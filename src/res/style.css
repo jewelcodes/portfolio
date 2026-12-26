@@ -580,7 +580,7 @@ input[type=radio] {
     }
 }
 
-@media screen and (min-width: 1367px) {
+@media screen and (min-width: 1600px) {
     .window {
         max-width: 33vw !important;
     }
